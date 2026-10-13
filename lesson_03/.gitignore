@@ -1,0 +1,4 @@
+/build*/
+/parser_tests
+/parser_example
+*.o
