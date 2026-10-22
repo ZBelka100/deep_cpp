@@ -1,0 +1,4 @@
+/build*/
+/matrix_tests
+/matrix_example
+*.o
