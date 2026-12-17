@@ -8,7 +8,7 @@
 и GCC или Clang с поддержкой C++20.
 
 ```bash
-cd lesson_11
+cd 08
 make       # собрать модуль
 make test  # запустить тесты
 ```
